@@ -4,7 +4,7 @@ This repository contains the source code for my personal portfolio website, deve
 The website is designed with simplicity, responsiveness, and clarity in mind, using core web technologies without external frameworks.
 
 🔗 GitHub Repo Link
-👉 https://github.com/Vedansh4590/vedansh-portfolio
+👉 https://vedansh4590.github.io/portfolio/
 
 🛠 Tech Stack
 HTML5
